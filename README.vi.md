@@ -21,24 +21,37 @@ Phát triển bởi Tống Tường.
 - Trước khi chép, bạn có thể quét thẻ. App mở từng clip và báo clip hỏng, clip 0 byte và clip thiếu sidecar của Sony.
 - Tên thư mục và tên file dùng được nhãn thẻ, dự án, ngày và số đếm. Bạn lưu được quy tắc thành preset.
 - Thẻ CF và thẻ SD có icon riêng. Nếu app nhận sai, bấm chuột phải vào thẻ để đổi.
+- Chép từng bước: đặt sẵn thông tin ngày quay, proxy, báo cáo và tháo ổ, rồi bấm bắt đầu một lần. Tắt app giữa chừng thì lần mở sau app làm tiếp.
 - App báo qua thông báo macOS hoặc Telegram khi chép xong hoặc có lỗi.
 
 ## Thư viện clip
 
-![Thư viện clip với thumbnail, ổ, reel và timecode](images/library-vi.png)
+![Thư viện clip với cây ngày quay, thumbnail và thông tin clip](images/library-vi.png)
 
-- Mỗi clip đã chép có thumbnail, reel, timecode và tên các ổ đang giữ clip đó. Rút ổ ra thì clip vẫn còn trong danh sách.
-- Gắn cờ, chấm sao, ghi scene, shot, take cho nhiều clip một lúc.
-- Xuất báo cáo PDF có thumbnail cho khách, hoặc danh sách clip dạng ALE, FCPXML, CSV.
+- Clip xếp theo ngày quay, hình hoặc tiếng, và reel. Rút ổ ra thì clip vẫn còn trong danh sách.
+- Tạo bin và smart folder. Gắn cờ, chấm sao, ghi scene, shot, take cho nhiều clip một lúc.
+- Thêm thư mục có sẵn vào thư viện mà không cần chép lại.
+- Nhập metadata từ CSV hoặc ALE. Khớp tiếng rời với hình theo timecode.
+- Báo cáo PDF: tổng kết ngày quay, báo cáo clip, bảng clip, contact sheet, báo cáo ổ.
+- Xuất danh sách clip dạng ALE, FCPXML, FCP7 XML, EDL và CSV.
+- Dùng chung thư viện giữa nhiều máy qua một thư mục chung. App chỉ gửi thông tin clip, không gửi footage.
 
-## Proxy và LUT
+## Trình xem và look
 
-![Bảng xuất proxy có xem trước LUT](images/proxy-vi.png)
+![Trình xem với bảng chỉnh look và cắt khung](images/viewer-vi.png)
 
-- Xuất proxy H.264, H.265 hoặc ProRes Proxy, cỡ 720p, 1080p hoặc bằng file gốc.
-- Áp LUT 3D dạng `.cube` và xem trước một khung hình.
-- Burn-in tên clip và timecode.
-- Proxy giữ tên clip, timecode và số kênh tiếng để relink trong phần mềm dựng.
+- Phát bằng phím J, K, L, đi từng khung hình, đặt in/out và điểm đánh dấu.
+- False color, cảnh báo cháy và bệt, focus peaking, waveform.
+- Mỗi clip có look riêng gồm CDL và LUT `.cube`. Có so sánh trước và sau.
+- Desqueeze, cắt khung và khung tỉ lệ. Xem 2 đến 4 clip cạnh nhau.
+
+## Proxy
+
+- H.264, H.265, ProRes Proxy, LT, 422, HQ, và DNxHD, DNxHR dạng MOV hoặc MXF.
+- Áp look, cắt khung và chỉ xuất đoạn in/out.
+- Burn-in tên clip, timecode, chữ tự đặt, QR, logo và watermark.
+- Thêm tiếng rời đã khớp vào proxy.
+- Proxy giữ tên clip và timecode để relink trong phần mềm dựng.
 
 ## Kiểm tra và niêm phong ổ
 
@@ -63,7 +76,9 @@ Onload kiểm tra bản mới mỗi lần mở. App có tiếng Việt và tiế
 ## Giới hạn
 
 - Xuất proxy từ file MXF cần gói [Pro Video Formats](https://support.apple.com/106396) miễn phí của Apple.
-- App chép và kiểm tra được file RAW của ARRI, RED và Blackmagic, nhưng không xuất được proxy từ các file đó.
+- App chép và kiểm tra được file RAW của ARRI và RED, nhưng không xem hay xuất proxy được từ các file đó.
+- Xem và xuất proxy từ BRAW cần cài Blackmagic RAW hoặc DaVinci Resolve.
+- Look chỉ dùng khi xem và xuất proxy. File gốc giữ nguyên.
 - Thư viện clip đọc metadata máy quay từ file Sony. Máy hãng khác hiện ít thông tin hơn.
 
 ## Báo lỗi
@@ -71,3 +86,7 @@ Onload kiểm tra bản mới mỗi lần mở. App có tiếng Việt và tiế
 Trong Onload, mở menu **Help** và chọn **Báo cáo lỗi…**. Bạn cũng có thể [tạo issue](https://github.com/tuongtong/onload-releases/issues).
 
 Hình trong ảnh chụp là video mẫu do máy tạo.
+
+## Giấy phép
+
+Onload kèm một bản FFmpeg 8.1.2 rút gọn để nén DNxHD và DNxHR, theo giấy phép LGPL 2.1. Mã nguồn FFmpeg và script build được đính kèm ở bản phát hành.

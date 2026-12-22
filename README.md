@@ -21,24 +21,37 @@ Developed by Tống Tường.
 - Before you copy, a scan can open each clip and report damaged clips, zero-byte clips and missing Sony sidecars.
 - Folder and file names can use the card label, project, date and a counter. You can save the rules as a preset.
 - Onload shows a different icon for CF and SD cards. If it picks the wrong one, right-click the card to change it.
+- Step-by-step copy lets you set the shoot day info, proxies, reports and drive eject first, then start once. If you quit partway, Onload continues the next time you open it.
 - A macOS notification or a Telegram message can tell you when a copy finishes or fails.
 
 ## Clip library
 
-![Clip library with thumbnails, drives, reels and timecode](images/library-en.png)
+![Clip library with a shoot day tree, thumbnails and clip details](images/library-en.png)
 
-- Every copied clip is listed with its thumbnail, reel, timecode and the drives that hold it. Clips stay in the list when you unplug a drive.
-- Flag clips, rate them, and log scene, shot and take for many clips at once.
-- Export a client report with thumbnails as a PDF, or a clip list as ALE, FCPXML or CSV.
+- Clips are grouped by shoot day, camera or sound, and reel. They stay in the list when you unplug a drive.
+- Make bins and smart folders. Flag clips, rate them, and log scene, shot and take for many clips at once.
+- Add an existing folder to the library without copying it again.
+- Import metadata from CSV or ALE. Match separate sound to picture by timecode.
+- PDF reports: shoot day summary, clip report, clip table, contact sheet and drive report.
+- Export clip lists as ALE, FCPXML, FCP7 XML, EDL and CSV.
+- Share the library between Macs through a shared folder. Onload sends clip information only, never footage.
 
-## Proxies and LUTs
+## Viewer and looks
 
-![Proxy export with a LUT preview](images/proxy-en.png)
+![Viewer with look and crop controls](images/viewer-en.png)
 
-- Export proxies in H.264, H.265 or ProRes Proxy, at 720p, 1080p or the original size.
-- Apply a 3D `.cube` LUT and see a preview frame before you export.
-- Burn in the clip name and timecode.
-- Proxies keep the clip name, timecode and audio channels for relinking in your editing software.
+- Play with J, K and L, step frame by frame, and set in/out points and markers.
+- False color, clipping warning, focus peaking and waveform.
+- Each clip can have its own look with a CDL and a `.cube` LUT. Compare before and after.
+- Desqueeze, crop and frame guides. View 2 to 4 clips side by side.
+
+## Proxies
+
+- H.264, H.265, ProRes Proxy, LT, 422 and HQ, plus DNxHD and DNxHR as MOV or MXF.
+- Apply the look and crop, and export only the in/out range.
+- Burn in the clip name, timecode, your own text, a QR code, a logo and a watermark.
+- Add matched separate sound to the proxy.
+- Proxies keep the clip name and timecode for relinking in your editing software.
 
 ## Verify and seal a drive
 
@@ -63,7 +76,9 @@ Onload checks for a new version each time you open it. The app is in English and
 ## Limits
 
 - Proxies from MXF files need Apple's free [Pro Video Formats](https://support.apple.com/106396) package.
-- Onload copies and verifies RAW files from ARRI, RED and Blackmagic cameras, but it cannot make proxies from them.
+- Onload copies and verifies RAW files from ARRI and RED cameras, but it cannot show them or make proxies from them.
+- Viewing BRAW and making proxies from it needs Blackmagic RAW or DaVinci Resolve installed.
+- Looks only affect viewing and proxies. Original files stay as they are.
 - The clip library reads camera metadata from Sony files. Other cameras show less information.
 
 ## Report a bug
@@ -71,3 +86,7 @@ Onload checks for a new version each time you open it. The app is in English and
 In Onload, choose **Help**, then **Report a bug…**. You can also [open an issue](https://github.com/tuongtong/onload-releases/issues).
 
 The footage in these screenshots is generated sample video.
+
+## Licenses
+
+Onload includes a reduced build of FFmpeg 8.1.2 for DNxHD and DNxHR, under LGPL 2.1. The FFmpeg source and the build script are attached to the release.
