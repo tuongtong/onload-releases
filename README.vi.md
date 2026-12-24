@@ -18,8 +18,12 @@ Phát triển bởi Tống Tường.
 - Bạn chọn cần mấy bản đã kiểm tra thì app mới báo thẻ an toàn để format.
 - Chép tiếp được sau khi bấm dừng, rút ổ hoặc tắt app. App giữ lại những file đã kiểm tra.
 - Cascade chép từ ổ đầu sang ổ tiếp theo, và vẫn so checksum với thẻ.
+- Cascade chạy được xen kẽ từng clip, nên ổ sau bắt đầu trước khi ổ đầu chép xong. App cũng chia thẻ luân phiên giữa các ổ được.
+- Giới hạn tốc độ từng ổ, hoặc đưa một thẻ đang chờ lên đầu hàng.
+- Xem tiến độ trên điện thoại cùng Wi-Fi. Trang này mặc định tắt, chỉ xem và không mã hóa, nên chỉ bật ở mạng tin được.
 - Trước khi chép, bạn có thể quét thẻ. App mở từng clip và báo clip hỏng, clip 0 byte và clip thiếu sidecar của Sony.
 - Tên thư mục và tên file dùng được nhãn thẻ, dự án, ngày và số đếm. Bạn lưu được quy tắc thành preset.
+- Tự thêm ô thông tin, ví dụ địa điểm, và bắt buộc điền trước khi chép.
 - Thẻ CF và thẻ SD có icon riêng. Nếu app nhận sai, bấm chuột phải vào thẻ để đổi.
 - Chép từng bước: đặt sẵn thông tin ngày quay, proxy, báo cáo và tháo ổ, rồi bấm bắt đầu một lần. Tắt app giữa chừng thì lần mở sau app làm tiếp.
 - App báo qua thông báo macOS hoặc Telegram khi chép xong hoặc có lỗi.
@@ -34,6 +38,7 @@ Phát triển bởi Tống Tường.
 - Nhập metadata từ CSV hoặc ALE. Khớp tiếng rời với hình theo timecode.
 - Báo cáo PDF: tổng kết ngày quay, báo cáo clip, bảng clip, contact sheet, báo cáo ổ.
 - Xuất danh sách clip dạng ALE, FCPXML, FCP7 XML, EDL và CSV.
+- Tải bản gốc hoặc proxy lên Google Drive, Frame.io hoặc S3. Bạn nối tài khoản của mình, rớt mạng thì app tải tiếp.
 - Dùng chung thư viện giữa nhiều máy qua một thư mục chung. App chỉ gửi thông tin clip, không gửi footage.
 
 ## Trình xem và look
@@ -43,6 +48,8 @@ Phát triển bởi Tống Tường.
 - Phát bằng phím J, K, L, đi từng khung hình, đặt in/out và điểm đánh dấu.
 - False color, cảnh báo cháy và bệt, focus peaking, waveform.
 - Mỗi clip có look riêng gồm CDL và LUT `.cube`. Có so sánh trước và sau.
+- Bánh xe màu Offset, Power, Slope, kèm vectorscope, parade, waveform và histogram.
+- Kho LUT có các bản chuyển log và look thông dụng. App cũng liệt kê LUT có sẵn trong DaVinci Resolve, Adobe và Final Cut Pro trên máy.
 - Desqueeze, cắt khung và khung tỉ lệ. Xem 2 đến 4 clip cạnh nhau.
 
 ## Proxy
@@ -61,6 +68,14 @@ Phát triển bởi Tống Tường.
 - Sửa file hỏng hoặc thiếu bằng một bản tốt ở ổ khác.
 - Niêm phong ổ trước khi giao. App ghi một ASC MHL cho cả ổ để người nhận tự kiểm tra.
 - Mỗi thẻ có báo cáo PDF và HTML ghi từng file kèm checksum.
+- Xuất checksum MD5, SHA-1, SHA-256, XXH3 hoặc XXH128 cho bên nhận.
+
+## Tự động
+
+- Chạy script riêng hoặc gọi webhook khi bắt đầu chép, chép xong hoặc có lỗi.
+- Mở Onload với thiết lập đã lưu qua liên kết `onload://`, ví dụ từ Shortcuts hoặc Stream Deck.
+- Chép, kiểm tra và tạo báo cáo từ Terminal bằng `offload-cli` nằm sẵn trong app.
+- Màn Nhật ký cho thấy từng ổ ghi, đọc lại hay chờ lúc nào.
 
 ## Cài đặt
 
