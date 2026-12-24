@@ -85,7 +85,8 @@ Onload needs a Mac with Apple silicon and macOS 14 or later. It does not need ff
 1. Download the `.dmg` file from the [latest release](https://github.com/tuongtong/onload-releases/releases/latest).
 2. Open it and drag Onload into Applications.
 3. Open Onload. Apple has not notarized the app, so macOS may block it the first time. If it does, open **System Settings**, go to **Privacy & Security**, and click **Open Anyway**.
-4. On first launch, Onload lists any permissions it still needs. You can return to this list in Settings.
+4. Enter your key. Onload shows a machine code. Send it to Tống Tường to get a key for that Mac.
+5. On first launch, Onload lists any permissions it still needs. You can return to this list in Settings.
 
 Onload checks for a new version each time you open it. The app is in English and Vietnamese.
 

@@ -85,7 +85,8 @@ Onload cần máy Mac chip Apple và macOS 14 trở lên. App không cần ffmpe
 1. Tải file `.dmg` ở [bản mới nhất](https://github.com/tuongtong/onload-releases/releases/latest).
 2. Mở file và kéo Onload vào Applications.
 3. Mở Onload. Apple chưa công chứng app này, nên macOS có thể chặn ở lần đầu. Nếu bị chặn, vào **Cài đặt hệ thống**, chọn **Quyền riêng tư & Bảo mật**, rồi bấm **Vẫn mở**.
-4. Ở lần mở đầu tiên, app liệt kê các quyền còn thiếu. Bạn xem lại được bảng này trong Cài đặt.
+4. Nhập key. App hiện mã máy, bạn gửi mã này cho Tống Tường để nhận key cho máy đó.
+5. Ở lần mở đầu tiên, app liệt kê các quyền còn thiếu. Bạn xem lại được bảng này trong Cài đặt.
 
 Onload kiểm tra bản mới mỗi lần mở. App có tiếng Việt và tiếng Anh.
 
