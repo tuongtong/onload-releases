@@ -20,6 +20,7 @@ Phát triển bởi Tống Tường.
 - Cascade chép từ ổ đầu sang ổ tiếp theo, và vẫn so checksum với thẻ.
 - Cascade chạy được xen kẽ từng clip, nên ổ sau bắt đầu trước khi ổ đầu chép xong. App cũng chia thẻ luân phiên giữa các ổ được.
 - Giới hạn tốc độ từng ổ, hoặc đưa một thẻ đang chờ lên đầu hàng.
+- Không bao giờ ghi đè file đã có. Trùng tên mà khác nội dung thì cả thẻ vào thư mục mới, ví dụ `A001_2`.
 - Xem tiến độ trên điện thoại cùng Wi-Fi. Trang này mặc định tắt, chỉ xem và không mã hóa, nên chỉ bật ở mạng tin được.
 - Trước khi chép, bạn có thể quét thẻ. App mở từng clip và báo clip hỏng, clip 0 byte và clip thiếu sidecar của Sony.
 - Tên thư mục và tên file dùng được nhãn thẻ, dự án, ngày và số đếm. Bạn lưu được quy tắc thành preset.

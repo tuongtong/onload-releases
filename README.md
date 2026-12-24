@@ -20,6 +20,7 @@ Developed by Tống Tường.
 - Cascade copies from the first drive to the next one, and still compares checksums with the card.
 - Cascade can also run clip by clip, so the next drive starts before the first one is finished. It can alternate cards between drives too.
 - Set a speed limit for each drive, or move a waiting card to the front of the queue.
+- Existing files are never overwritten. If a different file has the same name, the whole card goes into a new folder, such as `A001_2`.
 - Watch progress on a phone on the same Wi-Fi. The page is off by default, view-only and not encrypted, so use it on a network you trust.
 - Before you copy, a scan can open each clip and report damaged clips, zero-byte clips and missing Sony sidecars.
 - Folder and file names can use the card label, project, date and a counter. You can save the rules as a preset.
