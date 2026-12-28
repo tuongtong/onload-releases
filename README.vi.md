@@ -1,21 +1,21 @@
 <p align="center"><img src="images/icon.png" width="112" alt="Icon Onload"></p>
 <h1 align="center">Onload</h1>
-<p align="center">Chép thẻ máy quay ra nhiều ổ, kiểm tra từng file và cho biết thẻ nào đã an toàn để format.</p>
+<p align="center">Chép thẻ máy quay ra nhiều ổ, kiểm tra từng file và cho biết thẻ nào format được.</p>
 <p align="center"><a href="https://github.com/tuongtong/onload-releases/releases/latest"><b>Tải cho Mac</b></a> · <a href="README.md">English</a></p>
 
 ![Onload đang chép hai thẻ sang hai SSD](images/copy-vi.png)
 
-Onload là app Mac cho ê-kíp quay phim. App đọc thẻ một lần và ghi ra tất cả các ổ cùng lúc. Sau đó app đọc lại bản chép trên từng ổ và so checksum XXH64 với thẻ. Khi đủ số bản khớp, app báo thẻ an toàn để format.
+Onload là app Mac cho ê-kíp quay phim. App đọc thẻ một lần và ghi ra tất cả các ổ cùng lúc. Sau đó app đọc lại bản chép trên từng ổ và so checksum XXH64 với thẻ. Khi đủ số bản khớp, app báo thẻ format được.
 
 Phát triển bởi Tống Tường.
 
 ## Chép thẻ
 
-![Hai thẻ đã kiểm tra xong và an toàn để format](images/done-vi.png)
+![Hai thẻ đã kiểm tra xong và format được](images/done-vi.png)
 
 - Chép nhiều thẻ sang nhiều ổ trong một lượt.
 - Ổ chậm ghi từ bộ đệm, nên thẻ và các ổ nhanh không phải chờ.
-- Bạn chọn cần mấy bản đã kiểm tra thì app mới báo thẻ an toàn để format.
+- Bạn chọn cần mấy bản đã kiểm tra thì app mới báo thẻ format được.
 - Chép tiếp được sau khi bấm dừng, rút ổ hoặc tắt app. App giữ lại những file đã kiểm tra.
 - Cascade chép từ ổ đầu sang ổ tiếp theo, và vẫn so checksum với thẻ.
 - Cascade chạy được xen kẽ từng clip, nên ổ sau bắt đầu trước khi ổ đầu chép xong. App cũng chia thẻ luân phiên giữa các ổ được.

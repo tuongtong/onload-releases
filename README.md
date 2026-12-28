@@ -76,7 +76,7 @@ Developed by Tống Tường.
 - Run your own scripts or call a webhook when a copy starts, finishes or fails.
 - Open Onload with a saved setup through `onload://` links, for example from Shortcuts or a Stream Deck.
 - Copy, verify and make reports from Terminal with `offload-cli`, which is inside the app.
-- The Activity screen shows when each drive was writing, reading back or waiting.
+- The Log screen shows when each drive was writing, reading back or waiting.
 
 ## Install
 
